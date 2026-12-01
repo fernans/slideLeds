@@ -1,0 +1,20 @@
+{
+    "stageWidth": 1280,
+    "stageHeight": 720,
+    "fullscreen": false,
+    "debug": false,
+    "serial": {
+        "port": "COM4",
+        "baud": 9600
+    },
+    "colores": [
+        {"url":"media/interface.jpg", "r":   0, "g":  0, "b":  0},
+        {"url":"media/pantalla2.jpg", "r":   0, "g":  0, "b":255},
+        {"url":"media/pantalla3.jpg", "r":   0, "g":255, "b":  0},
+        {"url":"media/pantalla4.jpg", "r":   0, "g":255, "b":255},
+        {"url":"media/pantalla5.jpg", "r": 255, "g":  0, "b":  0},
+        {"url":"media/pantalla6.jpg", "r": 255, "g":  0, "b":255},
+        {"url":"media/pantalla7.jpg", "r": 255, "g":255, "b":  0},
+        {"url":"media/pantalla8.jpg", "r": 255, "g":255, "b":255}
+    ]
+}
